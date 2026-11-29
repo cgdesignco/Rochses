@@ -1,0 +1,12 @@
+# Security updates: GitHub opens a pull request when a package this site uses has a known
+# vulnerability, and once a week for routine updates. Check the preview build, then merge.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]

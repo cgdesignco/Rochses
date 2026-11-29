@@ -1,0 +1,12 @@
+---
+// Cloudflare Pages serves this (built as 404.html) for any address that doesn't exist.
+// Without it, Pages would answer every unknown address with the home page.
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Page not found — Rochses">
+	<main class="flex min-h-screen flex-col items-center justify-center gap-8 px-6 text-center">
+		<p class="font-sans text-xs font-light uppercase tracking-[0.5em] text-ink-soft">404</p>
+		<h1 class="font-serif text-3xl uppercase tracking-[0.15em] text-ink sm:text-4xl">Not found</h1>
+		<a href="/" class="font-sans text-xs font-medium uppercase tracking-[0.3em] text-ink underline underline-offset-8">Return to Rochses</a>
+	</main>
+</Layout>
